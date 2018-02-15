@@ -1,3 +1,8 @@
+#### 02-09-2016
+[server has gone away](https://github.com/theworlddecoded/mysql-server/wiki/server-has-gone-away)
+
+***
+
 #### 06-10-2015
 [change memory tables capacity](https://github.com/theworlddecoded/mysql-server/wiki/change-memory-tables-capacity)
 
