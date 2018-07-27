@@ -9,4 +9,4 @@ select @@global.max_connections;
 +-------------------------------+
 |                           512 |
 +-------------------------------+
-1 row in set (0.00 sec){.console}
+1 row in set (0.00 sec)
