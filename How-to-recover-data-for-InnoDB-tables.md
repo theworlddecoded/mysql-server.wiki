@@ -1,6 +1,10 @@
 ## If you do not have the data structure of table
 
 ## If you have the structure backup and you need only the data
+check settings: innodb_file_per_table=1
+```
+select @@GLOBAL.innodb_file_per_table;
+```
 
 ```mysql
 ALTER TABLE table_name DISCARD TABLESPACE;
