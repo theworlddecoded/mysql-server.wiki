@@ -1,3 +1,8 @@
+#### 03-02-2019
+[how to recover data from innodb tables](https://github.com/theworlddecoded/mysql-server/wiki/How-to-recover-data-for-InnoDB-tables)
+
+***
+
 #### 02-09-2016
 [server has gone away](https://github.com/theworlddecoded/mysql-server/wiki/server-has-gone-away)
 
