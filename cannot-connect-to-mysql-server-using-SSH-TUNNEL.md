@@ -1,3 +1,8 @@
+You can use this cmd for older versions
+```less
+mysql_secure_installation
+```
+else
 ```mysql
 mysql> select Host,User,authentication_string,plugin from user;
 +-----------+------------------+-------------------------------------------+-----------------------+
